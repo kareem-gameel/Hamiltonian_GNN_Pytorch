@@ -1,0 +1,38 @@
+# Paths (relative to main.py location or absolute)
+data:
+  train_path: "../splits/split_raw_rocksalts_train__AgBr_test/train_graphs.pt"
+  test_path:  "../splits/split_raw_rocksalts_train__AgBr_test/test_graphs.pt"
+
+run:
+  runs_dir: "model_training"     # parent directory
+  tag: "AgBr_holdout_raw"        # appears in run folder name
+
+train:
+  amp: true
+  num_workers: 4
+  pin_memory: true
+  persistent_workers: true
+  prefetch_factor: 2
+  seed: 42
+  epochs: 40000
+  batch_train: 32
+  batch_test: 64
+  lr: 1e-3
+  weight_decay: 1e-4
+  print_every: 20
+  checkpoint_every: 20
+
+  # walltime guard (seconds). null disables.
+  walltime_sec: 86400 #24 hours  #null
+  buffer_sec: 300 # 5 min
+
+model:
+  hidden: 128
+  layers: 4
+  edge_mlp_width: 96
+  dropout: 0.05
+  aggr: "mean"
+  use_global_feats: true
+
+target_norm:
+  ddof: 0   # train-only normalization

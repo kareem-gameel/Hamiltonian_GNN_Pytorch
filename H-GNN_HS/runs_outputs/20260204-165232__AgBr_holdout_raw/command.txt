@@ -1,0 +1,1 @@
+/home/gameelka/torch_env/bin/python main.py --mode train --config-yml configs/run.yml

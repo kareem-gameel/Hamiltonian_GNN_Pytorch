@@ -1,0 +1,23 @@
+{
+  "input_pt": "/Users/kareem/PycharmProjects/GNN_Hamiltonian/UNormalized_GNN_HS/ham_gap_HS_graphs_raw.pt",
+  "crystal_included": "rocksalts",
+  "crystal_excluded": "all others (e.g., znblends)",
+  "test_material": "Ag_Br",
+  "counts": {
+    "total_graphs_in_file": 10562,
+    "rocksalts_graphs": 5188,
+    "train_graphs": 5124,
+    "test_graphs": 64
+  },
+  "uniques": {
+    "train_unique_materials": 83,
+    "test_unique_materials": 1,
+    "test_unique_k_index": 64
+  },
+  "train_kpoints_per_material": {
+    "min": 54,
+    "median": 64.0,
+    "max": 64,
+    "num_materials_with_64_k": 57
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "mode": "train",
+  "norm": {
+    "mu_train_eV": 5.120389091762279,
+    "sigma_train_eV": 2.508725210562671,
+    "ddof": 0
+  },
+  "train_path": "/scratch/gameelka/gnn_hamiltonian/GNN_HS/splits/split_raw_rocksalts_train__AgBr_test/train_graphs.pt",
+  "test_path": "/scratch/gameelka/gnn_hamiltonian/GNN_HS/splits/split_raw_rocksalts_train__AgBr_test/test_graphs.pt",
+  "start_epoch": 1,
+  "best_epoch_init": -1,
+  "best_val_init": Infinity
+}

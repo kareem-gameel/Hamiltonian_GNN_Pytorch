@@ -1,0 +1,10 @@
+/*
+!/.gitignore
+!/Geom-GNN/
+!/H-GNN_HS/
+
+# Large local artifact (GitHub hard limit is 100MB)
+H-GNN_HS/ham_gap_HS_graphs_raw.pt
+
+# Large local artifact (GitHub hard limit is 100MB)
+H-GNN_HS/ham_gap_HS_graphs_raw.pt
